@@ -4,17 +4,6 @@ Raspberry Pi Pico + WS2812B LED-Streifen
 Zielgruppe: Schüler*innen ab 12 Jahren
 Dauer: 3 Stunden
 
-KURSABLAUF
-00:00–00:10  10 min  Begrüßung und Einführung
-00:10–00:25  15 min  Thonny und MicroPython kennenlernen
-00:25–00:45  20 min  Erste LED einschalten
-00:45–01:10  25 min  Farben programmieren
-01:10–01:20  10 min  Pause
-01:20–01:45  25 min  Alle 10 LEDs steuern
-01:45–02:10  25 min  Lauflichter und Animationen
-02:10–02:20  10 min  Pause
-02:20–02:45  25 min  Eigene Lichtshow vorbereiten
-02:45–03:00  15 min  Eigene Lichtshow präsentieren
 """
 
 # ==============================================
