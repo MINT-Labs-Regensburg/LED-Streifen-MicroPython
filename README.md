@@ -28,7 +28,7 @@
 
 Diese Materialien sollten für die Schüler\*innen ausgedruckt werden:
 
-- [**`aufgabe_alle.py`**](04_Aufgaben/aufgabe_alle.py) - Alle Programmieraufgaben in einer Datei
+- [**`aufgaben_alle.py`**](04_Aufgaben/aufgaben_alle.py) - Alle Programmieraufgaben und Kursablauf in einer Datei
 - [**`python-cheat-sheet.pdf`**](assets/python-cheat-sheet.pdf) - Python Kurzübersicht zum Nachschlagen
 - [**`raspberry-pi-pico-gpio.png`**](assets/raspberry-pi-pico-gpio.png) - GPIO Pin-Belegung des Raspberry Pi Pico
 
@@ -58,10 +58,11 @@ Diese Programmieraufgaben werden während des Kurses gemeinsam gelöst:
 
 #### `04_Aufgaben/` - Lösungen
 
-- [**`loesung01.py`**](04_Aufgaben/loesung01.py) - SOS Signal mit einzelner LED
-- [**`loesung02.py`**](04_Aufgaben/loesung02.py) - Ampelschaltung mit LED-Streifen
-- [**`loesung03.py`**](04_Aufgaben/loesung03.py) - Ping Pong Lauflicht
-- [**`loesung04.py`**](04_Aufgaben/loesung04.py) - Pulsierender Regenbogen
+- [**`loesung01.py`**](04_Aufgaben/loesung01.py) - Erste LED einschalten
+- [**`loesung02.py`**](04_Aufgaben/loesung02.py) - Farben programmieren
+- [**`loesung03.py`**](04_Aufgaben/loesung03.py) - Alle 10 LEDs steuern
+- [**`loesung04.py`**](04_Aufgaben/loesung04.py) - Einfaches Lauflicht
+- [**`loesung05.py`**](04_Aufgaben/loesung05.py) - Taster und LED-Streifen
 
 Jede Aufgabe wird live im Kurs programmiert.
 
@@ -72,6 +73,7 @@ Dieses Material können die Schüler\*innen mit nach Hause nehmen
 - 1x Raspberry Pi Pico H mit Header Pins (Mit von uns vorinstalliertem MicroPython)
 - 1x LED + 220 Ohm Widerstand + Jumper Kabeln (weiblich rot, blau) von uns vorbereitet
 - 1x WS2812B LED-Streifen (10 LEDs) mit drei Anschluss-Jumperkabeln (weiblich rot, blau, gelb) von uns vorbereitet
+- 1x Taster und Jumper Kabel für den Taster-Teil (GP15 zu 3V3)
 
 Die Schüler\*innen benötigen zu Hause einen Computer mit Internetzugriff um darauf Thonny zu installieren. (Windows, Mac, Linux)
 

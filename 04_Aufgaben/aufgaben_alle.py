@@ -1,7 +1,23 @@
 """
-ALLE AUFGABEN: LED-Streifen Programmierung
+LED-STREIFEN PROGRAMMIEREN
 Raspberry Pi Pico + WS2812B LED-Streifen
+Zielgruppe: Schüler*innen ab 12 Jahren
+Dauer: 3 Stunden
 
+KURSABLAUF
+00:00–00:10  10 min  Begrüßung und Einführung
+00:10–00:25  15 min  Thonny und MicroPython kennenlernen
+00:25–00:45  20 min  Erste LED einschalten
+00:45–01:10  25 min  Farben programmieren
+01:10–01:20  10 min  Pause
+01:20–01:45  25 min  Alle 10 LEDs steuern
+01:45–02:10  25 min  Lauflichter und Animationen
+02:10–02:20  10 min  Pause
+02:20–02:45  25 min  Taster und LED-Streifen
+02:45–03:00  15 min  Eigene Lichtshow präsentieren
+
+Für den Taster-Teil wird zusätzlich ein Taster benötigt. Schließe ihn
+zwischen GP15 und 3V3 an (niemals an 5V).
 """
 
 # ==============================================
@@ -12,64 +28,73 @@ import machine
 import time
 from neopixel import NeoPixel
 
-# Einzelne LED Setup (für Aufgabe 1)
-einzelne_led = machine.Pin(25, machine.Pin.OUT)  # 25 oder 16 oder ...
+# Eingebaute LED des Pico (für Aufgabe 1)
+einzelne_led = machine.Pin(25, machine.Pin.OUT)
 
 # LED-Streifen Setup
-LED_GP = 16  # oder 25 oder ...
+LED_GP = 16
 ANZAHL_LEDS = 10
 pin = machine.Pin(LED_GP, machine.Pin.OUT)
 leds = NeoPixel(pin, ANZAHL_LEDS)
 
 # ==============================================
-# AUFGABE 1: Einzelne LED - SOS Signal
+# AUFGABE 1: Erste LED einschalten
 # ==============================================
 """
-Programmiere ein SOS-Signal mit der einzelnen LED:
-- 3x kurz blinken (S)
-- 3x lang blinken (O)
-- 3x kurz blinken (S)
-- 2 Sekunden Pause
-- Wiederhole das ganze 5 mal
+Schalte die eingebaute LED des Pico ein und wieder aus.
 
-Tipp: Kurz = 0.2 Sekunden, Lang = 0.8 Sekunden
+Tipp: Verwende einzelne_led.value(1) zum Einschalten und
+einzelne_led.value(0) zum Ausschalten.
 """
 
 # ==============================================
-# AUFGABE 2: LED-Streifen - Ampelschaltung
+# AUFGABE 2: Farben programmieren
 # ==============================================
 """
-Erstelle eine Ampelschaltung:
-- Erste LED rot für 3 Sekunden
-- Erste LED gelb für 1 Sekunde  
-- Erste LED grün für 3 Sekunden
-- Wiederhole endlos
+Zeige nacheinander Rot, Grün und Blau auf der ersten LED des Streifens.
 
-Erweitere es: Zeige alle drei Farben gleichzeitig auf LED 1, 2, 3
+Tipp: Eine Farbe besteht aus drei Zahlen: (Rot, Grün, Blau).
+Die erste LED hat den Index 0. Nach jeder Farbänderung braucht
+der Streifen leds.write().
 """
 
 # ==============================================
-# AUFGABE 3: Lauflicht - Ping Pong
+# AUFGABE 3: Alle 10 LEDs steuern
 # ==============================================
 """
-Programmiere ein "Ping Pong" Lauflicht:
-- Eine LED läuft von links nach rechts
-- Am Ende angekommen läuft sie zurück von rechts nach links
-- Das wiederholt sich endlos
-- Verwende eine schöne Farbe deiner Wahl
+Schalte alle 10 LEDs in derselben Farbe ein.
 
-Tipp: Du brauchst zwei Schleifen - eine vorwärts, eine rückwärts
+Tipp: Verwende eine for-Schleife mit range(ANZAHL_LEDS).
 """
 
 # ==============================================
-# AUFGABE 4: Regenbogen - Pulsierende Helligkeit
+# AUFGABE 4: Einfaches Lauflicht
 # ==============================================
 """
-Erstelle einen pulsierenden Regenbogen:
-- Zeige alle Regenbogenfarben auf dem LED-Streifen
-- Die Helligkeit soll langsam hoch und runter gehen
-- Wie ein "atmender" Regenbogen
+Lass eine LED in einer Farbe von links nach rechts über den
+Streifen laufen. Zwischen den Schritten soll eine kurze Pause sein.
 
-Tipp: Du musst die RGB-Werte mit einem Faktor multiplizieren
-der zwischen 0.1 und 1.0 wechselt
+Tipp: Schalte vor jedem Schritt alle LEDs aus und dann die aktuelle
+LED ein. Verwende time.sleep(0.1) für die Pause.
+"""
+
+# ==============================================
+# AUFGABE 5: Taster und LED-Streifen
+# ==============================================
+"""
+Wenn der Taster gedrückt wird, soll der ganze Streifen leuchten.
+Wenn er losgelassen wird, sollen alle LEDs ausgehen.
+
+Der Taster ist an GP15 angeschlossen. Verwende den internen Pull-down:
+machine.Pin(15, machine.Pin.IN, machine.Pin.PULL_DOWN)
+Tipp: taster.value() ist 1, solange der Taster gedrückt ist.
+"""
+
+# ==============================================
+# ABSCHLUSS: Eigene Lichtshow
+# ==============================================
+"""
+Stelle deine eigene kurze Lichtshow zusammen:
+- Wähle Farben und eine einfache Animation aus den Aufgaben.
+- Zeige sie der Gruppe und erkläre kurz, was dein Programm macht.
 """
