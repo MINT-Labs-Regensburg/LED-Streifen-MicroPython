@@ -1,5 +1,5 @@
 """
-AUFGABE 5: Taster und LED-Streifen
+OPTIONAL FÜR FORTGESCHRITTENE: Taster und LED-Streifen
 
 Bei gedrücktem Taster leuchtet der Streifen, sonst ist er aus.
 Der Taster liegt zwischen GP15 und 3V3.

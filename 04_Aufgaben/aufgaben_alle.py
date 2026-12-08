@@ -13,11 +13,8 @@ KURSABLAUF
 01:20–01:45  25 min  Alle 10 LEDs steuern
 01:45–02:10  25 min  Lauflichter und Animationen
 02:10–02:20  10 min  Pause
-02:20–02:45  25 min  Taster und LED-Streifen
+02:20–02:45  25 min  Eigene Lichtshow vorbereiten
 02:45–03:00  15 min  Eigene Lichtshow präsentieren
-
-Für den Taster-Teil wird zusätzlich ein Taster benötigt. Schließe ihn
-zwischen GP15 und 3V3 an (niemals an 5V).
 """
 
 # ==============================================
@@ -79,15 +76,19 @@ LED ein. Verwende time.sleep(0.1) für die Pause.
 """
 
 # ==============================================
-# AUFGABE 5: Taster und LED-Streifen
+# OPTIONAL FÜR FORTGESCHRITTENE: Taster
 # ==============================================
 """
-Wenn der Taster gedrückt wird, soll der ganze Streifen leuchten.
-Wenn er losgelassen wird, sollen alle LEDs ausgehen.
+Wenn du schon fertig bist und ein Taster vorhanden ist:
+Lass den LED-Streifen leuchten, solange du den Taster drückst.
+Beim Loslassen sollen alle LEDs ausgehen.
 
-Der Taster ist an GP15 angeschlossen. Verwende den internen Pull-down:
-machine.Pin(15, machine.Pin.IN, machine.Pin.PULL_DOWN)
-Tipp: taster.value() ist 1, solange der Taster gedrückt ist.
+Schließe den Taster zwischen GP15 und 3V3 an, nicht an 5V.
+Verwende den internen Pull-down:
+taster = machine.Pin(15, machine.Pin.IN, machine.Pin.PULL_DOWN)
+
+Tipp: taster.value() ist 1, wenn der Taster gedrückt ist.
+Prüfe den Wert in einer while-Schleife mit if und else.
 """
 
 # ==============================================

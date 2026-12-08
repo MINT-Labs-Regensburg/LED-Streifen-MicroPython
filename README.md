@@ -62,9 +62,11 @@ Diese Programmieraufgaben werden während des Kurses gemeinsam gelöst:
 - [**`loesung02.py`**](04_Aufgaben/loesung02.py) - Farben programmieren
 - [**`loesung03.py`**](04_Aufgaben/loesung03.py) - Alle 10 LEDs steuern
 - [**`loesung04.py`**](04_Aufgaben/loesung04.py) - Einfaches Lauflicht
-- [**`loesung05.py`**](04_Aufgaben/loesung05.py) - Taster und LED-Streifen
+- [**`loesung05.py`**](04_Aufgaben/loesung05.py) - Optional: Taster und LED-Streifen
 
-Jede Aufgabe wird live im Kurs programmiert.
+Die Grundaufgaben werden live im Kurs programmiert. Die Taster-Aufgabe ist
+eine optionale Zusatzaufgabe für Fortgeschrittene und kein Pflichtteil des
+Kursablaufs.
 
 ## Benötigte Hardware
 
@@ -73,7 +75,9 @@ Dieses Material können die Schüler\*innen mit nach Hause nehmen
 - 1x Raspberry Pi Pico H mit Header Pins (Mit von uns vorinstalliertem MicroPython)
 - 1x LED + 220 Ohm Widerstand + Jumper Kabeln (weiblich rot, blau) von uns vorbereitet
 - 1x WS2812B LED-Streifen (10 LEDs) mit drei Anschluss-Jumperkabeln (weiblich rot, blau, gelb) von uns vorbereitet
-- 1x Taster und Jumper Kabel für den Taster-Teil (GP15 zu 3V3)
+
+Für die optionale Taster-Aufgabe zusätzlich: 1x Taster und Jumper-Kabel
+(Anschluss zwischen GP15 und 3V3).
 
 Die Schüler\*innen benötigen zu Hause einen Computer mit Internetzugriff um darauf Thonny zu installieren. (Windows, Mac, Linux)
 
