@@ -1,20 +1,28 @@
 """
-AUFGABE 3: Alle 10 LEDs steuern
+AUFGABE 3: Farben programmieren
 
-Schalte alle LEDs in derselben Farbe ein.
+Zeige nacheinander Rot, Grün und Blau auf der ersten LED des Streifens.
 """
 
 import machine
+import time
 from neopixel import NeoPixel
 
-LED_GP = 16
+PIN_NR = 16
 ANZAHL_LEDS = 10
-pin = machine.Pin(LED_GP, machine.Pin.OUT)
-leds = NeoPixel(pin, ANZAHL_LEDS)
+data_pin = machine.Pin(PIN_NR, machine.Pin.OUT)
+leds = NeoPixel(data_pin, ANZAHL_LEDS)
 
-farbe = (0, 100, 255)
+farben = [
+    (255, 0, 0),  # Rot
+    (0, 255, 0),  # Grün
+    (0, 0, 255),  # Blau
+]
 
-for i in range(ANZAHL_LEDS):
-    leds[i] = farbe
+for farbe in farben:
+    leds[0] = farbe
+    leds.write()
+    time.sleep(1)
 
+leds[0] = (0, 0, 0)
 leds.write()

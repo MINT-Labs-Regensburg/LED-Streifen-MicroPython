@@ -18,10 +18,10 @@ from neopixel import NeoPixel
 einzelne_led = machine.Pin(25, machine.Pin.OUT)
 
 # LED-Streifen Setup
-LED_GP = 16
+PIN_NR = 16
 ANZAHL_LEDS = 10
-pin = machine.Pin(LED_GP, machine.Pin.OUT)
-leds = NeoPixel(pin, ANZAHL_LEDS)
+data_pin = machine.Pin(PIN_NR, machine.Pin.OUT)
+leds = NeoPixel(data_pin, ANZAHL_LEDS)
 
 # ==============================================
 # AUFGABE 1: Erste LED einschalten
@@ -34,7 +34,17 @@ einzelne_led.value(0) zum Ausschalten.
 """
 
 # ==============================================
-# AUFGABE 2: Farben programmieren
+# AUFGABE 2: Eine LED einschalten
+# ==============================================
+"""
+Schalte die erste LED rot ein.
+
+Tipp: Die erste LED hat den Index 0.
+Mit leds.write() werden die Farben angezeigt.
+"""
+
+# ==============================================
+# AUFGABE 3: Farben programmieren
 # ==============================================
 """
 Zeige nacheinander Rot, Grün und Blau auf der ersten LED des Streifens.
@@ -45,7 +55,7 @@ der Streifen leds.write().
 """
 
 # ==============================================
-# AUFGABE 3: Alle 10 LEDs steuern
+# AUFGABE 4: Alle 10 LEDs steuern
 # ==============================================
 """
 Schalte alle 10 LEDs in derselben Farbe ein.
@@ -54,7 +64,7 @@ Tipp: Verwende eine for-Schleife mit range(ANZAHL_LEDS).
 """
 
 # ==============================================
-# AUFGABE 4: Einfaches Lauflicht
+# AUFGABE 5: Einfaches Lauflicht
 # ==============================================
 """
 Lass eine LED in einer Farbe von links nach rechts über den

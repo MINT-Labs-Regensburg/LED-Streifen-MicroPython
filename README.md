@@ -59,10 +59,11 @@ Diese Programmieraufgaben werden während des Kurses gemeinsam gelöst:
 #### `04_Aufgaben/` - Lösungen
 
 - [**`loesung01.py`**](04_Aufgaben/loesung01.py) - Erste LED einschalten
-- [**`loesung02.py`**](04_Aufgaben/loesung02.py) - Farben programmieren
-- [**`loesung03.py`**](04_Aufgaben/loesung03.py) - Alle 10 LEDs steuern
-- [**`loesung04.py`**](04_Aufgaben/loesung04.py) - Einfaches Lauflicht
-- [**`loesung05.py`**](04_Aufgaben/loesung05.py) - Optional: Taster und LED-Streifen
+- [**`loesung02.py`**](04_Aufgaben/loesung02.py) - Eine LED einschalten
+- [**`loesung03.py`**](04_Aufgaben/loesung03.py) - Farben programmieren
+- [**`loesung04.py`**](04_Aufgaben/loesung04.py) - Alle 10 LEDs steuern
+- [**`loesung05.py`**](04_Aufgaben/loesung05.py) - Einfaches Lauflicht
+- [**`loesung06.py`**](04_Aufgaben/loesung06.py) - Optional: Taster und LED-Streifen
 
 Die Grundaufgaben werden live im Kurs programmiert. Die Taster-Aufgabe ist
 eine optionale Zusatzaufgabe für Fortgeschrittene und kein Pflichtteil des

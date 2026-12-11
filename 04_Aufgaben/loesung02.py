@@ -1,28 +1,22 @@
 """
-AUFGABE 2: Farben programmieren
+AUFGABE 2: Eine LED einschalten
 
-Zeige nacheinander Rot, Grün und Blau auf der ersten LED des Streifens.
+Schalte die erste LED rot ein.
 """
 
 import machine
-import time
 from neopixel import NeoPixel
 
-LED_GP = 16
-ANZAHL_LEDS = 10
-pin = machine.Pin(LED_GP, machine.Pin.OUT)
-leds = NeoPixel(pin, ANZAHL_LEDS)
 
-farben = [
-    (255, 0, 0),  # Rot
-    (0, 255, 0),  # Grün
-    (0, 0, 255),  # Blau
-]
+# GPIO-Pin, an dem die Datenleitung des LED-Streifens angeschlossen ist
+PIN_NR = 16
+# data_pin als Output schalten
+data_pin = machine.Pin(PIN_NR, machine.Pin.OUT)
 
-for farbe in farben:
-    leds[0] = farbe
-    leds.write()
-    time.sleep(1)
+# LED-Streifen mit 10 LEDs einrichten
+leds = NeoPixel(data_pin, 10)
 
-leds[0] = (0, 0, 0)
+# Erste LED (Index 0) auf Rot setzen (RGB)
+leds[0] = (255, 0, 0)
+# Farbänderung an den LED-Streifen senden
 leds.write()

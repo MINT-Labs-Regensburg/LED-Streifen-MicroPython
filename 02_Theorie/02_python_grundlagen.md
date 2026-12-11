@@ -47,9 +47,9 @@ import machine
 from neopixel import NeoPixel
 
 # Hardware konfigurieren
-LED_GP = 16  # GPIO16 für LED-Streifen
+PIN_NR = 16  # GPIO16 für LED-Streifen
 ANZAHL_LEDS = 10
-pin = machine.Pin(LED_GP, machine.Pin.OUT)
+data_pin = machine.Pin(PIN_NR, machine.Pin.OUT)
 
 ```
 
@@ -92,8 +92,8 @@ import time, machine
 from neopixel import NeoPixel
 
 # 2. HARDWARE SETUP
-LED_GP = 16
-leds = NeoPixel(machine.Pin(LED_GP, machine.Pin.OUT), 10)
+PIN_NR = 16
+leds = NeoPixel(machine.Pin(PIN_NR, machine.Pin.OUT), 10)
 
 # 3. FARBEN
 ROT = (255, 0, 0)

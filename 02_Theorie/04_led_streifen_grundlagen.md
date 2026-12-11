@@ -47,10 +47,10 @@ LED-Streifen    →    Raspberry Pi Pico
 import machine
 from neopixel import NeoPixel
 
-LED_GP = 16                                 # GPIO16 für Datenleitung
+PIN_NR = 16                                 # GPIO16 für Datenleitung
 ANZAHL_LEDS = 10                            # Standard-Streifenlänge
-pin = machine.Pin(LED_GP, machine.Pin.OUT)  # Pin als Ausgang setzen
-leds = NeoPixel(pin, ANZAHL_LEDS)           # leds initialisieren
+data_pin = machine.Pin(PIN_NR, machine.Pin.OUT)  # Pin als Ausgang setzen
+leds = NeoPixel(data_pin, ANZAHL_LEDS)      # leds initialisieren
 ```
 
 

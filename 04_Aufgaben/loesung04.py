@@ -1,25 +1,20 @@
 """
-AUFGABE 4: Einfaches Lauflicht
+AUFGABE 4: Alle 10 LEDs steuern
 
-Lass eine LED in einer Farbe von links nach rechts laufen.
+Schalte alle LEDs in derselben Farbe ein.
 """
 
 import machine
-import time
 from neopixel import NeoPixel
 
-LED_GP = 16
+PIN_NR = 16
 ANZAHL_LEDS = 10
-pin = machine.Pin(LED_GP, machine.Pin.OUT)
-leds = NeoPixel(pin, ANZAHL_LEDS)
+data_pin = machine.Pin(PIN_NR, machine.Pin.OUT)
+leds = NeoPixel(data_pin, ANZAHL_LEDS)
 
 farbe = (0, 100, 255)
-aus = (0, 0, 0)
 
-while True:
-    for i in range(ANZAHL_LEDS):
-        for j in range(ANZAHL_LEDS):
-            leds[j] = aus
-        leds[i] = farbe
-        leds.write()
-        time.sleep(0.1)
+for i in range(ANZAHL_LEDS):
+    leds[i] = farbe
+
+leds.write()
