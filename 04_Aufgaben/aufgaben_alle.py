@@ -27,15 +27,15 @@ leds = NeoPixel(data_pin, ANZAHL_LEDS)
 # AUFGABE 1: Erste LED einschalten
 # ==============================================
 """
-Schalte die eingebaute LED des Pico ein und wieder aus.
+Schalte die eingebaute LED des Pico (pin 25) ein und wieder aus.
 
 Tipp: Verwende einzelne_led.value(1) zum Einschalten und
 einzelne_led.value(0) zum Ausschalten.
 """
 
-# ==============================================
-# AUFGABE 2: Eine LED einschalten
-# ==============================================
+# ===================================================
+# AUFGABE 2: Eine RGB LED am LED Streifen einschalten
+# ===================================================
 """
 Schalte die erste LED rot ein.
 

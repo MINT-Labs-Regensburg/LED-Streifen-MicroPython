@@ -1,5 +1,5 @@
 """
-AUFGABE 2: Eine LED einschalten
+AUFGABE 2: Eine RGB LED am LED Streifen einschalten
 
 Schalte die erste LED rot ein.
 """
