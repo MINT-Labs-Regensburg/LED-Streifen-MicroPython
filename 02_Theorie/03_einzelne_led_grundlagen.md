@@ -46,6 +46,10 @@ LED (-) Kathode → GND (Pico)
 
 *Das Foto zeigt eine einzelne LED mit Widerstand, verbunden mit dem Raspberry Pi Pico. Die Anode ist über den Widerstand an GP16 angeschlossen, die Kathode an GND.*
 
+### Anschluss auf dem Breadboard
+
+![Einzelne LED mit 220-Ohm-Widerstand am Raspberry Pi Pico auf dem Breadboard](../assets/single_led_board.jpg)
+
  💡 **Eingebaute LED:** Der Raspberry Pi Pico H hat bereits eine LED auf der Platine. Sie ist an GP25 angeschlossen und benötigt keine zusätzliche Verkabelung oder einen Widerstand. Um sie mit dem Beispiel unten zu verwenden, ersetze `machine.Pin(16, machine.Pin.OUT)` durch `machine.Pin(25, machine.Pin.OUT)`. Beim Pico W wird die eingebaute LED stattdessen mit `machine.Pin("LED", machine.Pin.OUT)` angesprochen.
 
 ## 📝 Beispiel-Code
