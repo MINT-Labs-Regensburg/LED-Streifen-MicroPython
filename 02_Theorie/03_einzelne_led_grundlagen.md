@@ -53,14 +53,17 @@ LED (-) Kathode → GND (Pico)
 import machine
 import time
 
+# GPIO 16 als Ausgang für die LED einstellen
 led = machine.Pin(16, machine.Pin.OUT)
 
-# LED blinken lassen
-for i in range(10):
-    led.value(1)  # AN
-    time.sleep(0.5)
-    led.value(0)  # AUS
-    time.sleep(0.5)
+# LED einschalten
+led.value(1)
+
+# Eine Sekunde warten
+time.sleep(1)
+
+# LED ausschalten
+led.value(0)
 ```
 ---
 
