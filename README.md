@@ -9,7 +9,7 @@
 
 ## Kurs-Übersicht
 **Zielgruppe**: Schüler\*innen  
-**Dauer**: 3 Stunden  oder Tage a 3 Stunden
+**Dauer**: 3 Stunden  oder 2 Tage a 3 Stunden
 **Editor**: **Thonny IDE** (benutzerfreundlichster Python-Editor)  
 **Hardware**: Raspberry Pi Pico + USB Kabel + WS2812B LED-Streifen + Einzel LED mit Widerstand
 
