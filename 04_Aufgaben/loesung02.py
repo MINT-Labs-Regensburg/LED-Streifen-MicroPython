@@ -9,7 +9,7 @@ from neopixel import NeoPixel
 
 
 # GPIO-Pin, an dem die Datenleitung des LED-Streifens angeschlossen ist
-PIN_NR = 16
+PIN_NR = 4
 # data_pin als Output schalten
 data_pin = machine.Pin(PIN_NR, machine.Pin.OUT)
 

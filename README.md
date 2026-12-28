@@ -30,7 +30,8 @@ Diese Materialien sollten für die Schüler\*innen ausgedruckt werden:
 
 - [**`aufgaben_alle.py`**](04_Aufgaben/aufgaben_alle.py) - Alle Programmieraufgaben und Kursablauf in einer Datei
 - [**`python-cheat-sheet.pdf`**](assets/python-cheat-sheet.pdf) - Python Kurzübersicht zum Nachschlagen
-- [**`raspberry-pi-pico-gpio.png`**](assets/raspberry-pi-pico-gpio.png) - GPIO Pin-Belegung des Raspberry Pi Pico
+- [**`raspberry-pi-pico-pinout.png`**](assets/raspberry-pi-pico-pinout.png) - GPIO Pin-Belegung des Raspberry Pi Pico
+- [**`led_strip_esp32_mini_board.png`**](assets/led_strip_esp32_mini_board.png) - Anschlussplan für LED-Streifen und ESP32-C3 SuperMini
 
 ## Kursdurchführung
 

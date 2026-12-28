@@ -7,7 +7,7 @@ Schalte alle LEDs in derselben Farbe ein.
 import machine
 from neopixel import NeoPixel
 
-PIN_NR = 16
+PIN_NR = 4
 ANZAHL_LEDS = 10
 data_pin = machine.Pin(PIN_NR, machine.Pin.OUT)
 leds = NeoPixel(data_pin, ANZAHL_LEDS)

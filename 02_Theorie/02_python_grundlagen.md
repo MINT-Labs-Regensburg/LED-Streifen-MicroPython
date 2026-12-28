@@ -47,7 +47,7 @@ import machine
 from neopixel import NeoPixel
 
 # Hardware konfigurieren
-PIN_NR = 16  # GPIO16 für LED-Streifen
+PIN_NR = 4  # GPIO4 für LED-Streifen
 ANZAHL_LEDS = 10
 data_pin = machine.Pin(PIN_NR, machine.Pin.OUT)
 
@@ -92,7 +92,7 @@ import time, machine
 from neopixel import NeoPixel
 
 # 2. HARDWARE SETUP
-PIN_NR = 16
+PIN_NR = 4
 leds = NeoPixel(machine.Pin(PIN_NR, machine.Pin.OUT), 10)
 
 # 3. FARBEN
@@ -111,7 +111,7 @@ main()
 ## 💡 Kursleiter\*innen-Hinweise
 - **Hands-on zuerst**: Direkt mit LEDs experimentieren, Theorie parallel erklären
 - **Live-Coding**: Gemeinsam Code entwickeln, Fehler bewusst machen und korrigieren
-- **Pin-Nummern beachten**: GP16 für LED-Streifen oder GP16 für einzelne LEDs
+- **Pin-Nummern beachten**: GP4 für LED-Streifen oder GP16 für einzelne LEDs
 - **Debugging**: `print()`-Befehle nutzen, schrittweise testen
 
 *Die detaillierten Erklärungen und Übungen werden während des Kurses interaktiv durchgeführt.*

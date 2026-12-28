@@ -27,7 +27,7 @@ USB: Direkte Verbindung
 
 ### Wichtige Pins für LED-Projekte:
 ```
-GP16   → LED-Streifen (Datenleitung)
+GP4    → LED-Streifen (Datenleitung)
 GP16   → Einzelne LED (zum Testen)
 GP25   → Interne eingebaute Raspberry Pico LED 
 GND    → Minus-Pol (Erdung)
@@ -37,4 +37,4 @@ VSYS   → 5V für LED-Streifen
 
 ## Raspberry Pi Pico GPIO-Pinout
 
-![Raspberry Pi Pico GPIO Pinout](../assets/raspberry-pi-pico-gpio.png)
+![Raspberry Pi Pico GPIO Pinout](../assets/raspberry-pi-pico-pinout.png)

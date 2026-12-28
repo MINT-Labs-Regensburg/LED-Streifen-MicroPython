@@ -30,7 +30,7 @@ LED-Streifen    →    Raspberry Pi Pico
 ────────────         ────────────────
 🔴 5V (Strom)   →    VSYS (5V) Pin 39
 ⚫ GND (Minus)  →    GND
-🟢 DIN (Daten)  →    GP16
+🟢 DIN (Daten)  →    GP4
 ```
 
 ### Beispielbild: LED-Streifen
@@ -38,6 +38,13 @@ LED-Streifen    →    Raspberry Pi Pico
 ![WS2812B LED-Streifen](../assets/LED_streifen.jpg)
 
 *Das Bild zeigt einen typischen WS2812B LED-Streifen, wie er im Kurs verwendet wird.*
+
+### Anschluss am ESP32-C3 SuperMini
+
+![LED-Streifen am ESP32-C3 SuperMini](../assets/led_strip_esp32_mini_board.png)
+
+*Direkte, verlötete Verbindung: 5V auf 5V, GND auf GND und GPIO4 auf DIN.*
+
 > 💡 **Hinweis:** Falls Jumperkabel verlötet werden sollen, achtet darauf, dass sie Kupfer-Litzen besitzen. Günstige Jumperkabel bestehen oft aus CCA (Copper Clad Aluminum) und lassen sich schlecht löten.
 
 
@@ -47,7 +54,7 @@ LED-Streifen    →    Raspberry Pi Pico
 import machine
 from neopixel import NeoPixel
 
-PIN_NR = 16                                 # GPIO16 für Datenleitung
+PIN_NR = 4                                  # GPIO4 für Datenleitung
 ANZAHL_LEDS = 10                            # Standard-Streifenlänge
 data_pin = machine.Pin(PIN_NR, machine.Pin.OUT)  # Pin als Ausgang setzen
 leds = NeoPixel(data_pin, ANZAHL_LEDS)      # leds initialisieren
